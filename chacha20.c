@@ -1,5 +1,4 @@
-#include "chacha20.h"
-
+#include "inc/chacha20.h"
 #include <string.h>
 
 #if CHACHA20_VARIANT == CHACHA20_VARIANT_RFC8439
